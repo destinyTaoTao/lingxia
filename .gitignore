@@ -1,0 +1,30 @@
+# Local configuration and private material
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Local runtime state, drafts and exports
+/.lingxia/
+/.local-data/
+/artifacts/
+*.lingxia
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Generated desktop builds and dependency directories
+node_modules/
+target/
+dist/
+coverage/
+*.log
+
+# OS and IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
